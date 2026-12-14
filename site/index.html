@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private Local AI with Ollama — Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div>
+      <h1 class="site-title"><a href="index.html">Private Local AI with Ollama</a></h1>
+      <p class="site-tagline">A beginner-friendly manual for running AI fully offline. No accounts, no cloud.</p>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="setup.html">1. Install Ollama</a>
+      <a href="models.html">2. Choose a Model</a>
+      <a href="drafting.html">3. Draft Privately</a>
+      <a href="safety.html">4. Data Safety</a>
+      <a href="faq.html">5. FAQ &amp; Troubleshooting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Welcome</h1>
+  <p>You write something personal—a journal entry, a letter, a work draft—and you want AI to help polish it. Today, most people paste that writing into a public chatbot, where it can be logged, read by human reviewers, or used to train future models.</p>
+  <p>This site shows you how to run a local AI model on your own computer with <strong>Ollama</strong>, so your words never leave your machine. No accounts, no cloud, no public chatbots.</p>
+
+  <h2>What you will learn</h2>
+  <ol>
+    <li><a href="setup.html">Install and run Ollama</a> on Windows, Mac, or Linux</li>
+    <li><a href="models.html">Choose and download a model</a> that fits your computer</li>
+    <li><a href="drafting.html">Draft privately</a> with Ollama, copying text in and out without the cloud</li>
+    <li><a href="safety.html">Keep your data safe</a> with the printable privacy checklist</li>
+    <li><a href="faq.html">Answers to common questions</a> and troubleshooting</li>
+  </ol>
+
+  <h2>Who this is for</h2>
+  <p>Beginner AI users, writers, and healthcare workers who want AI help without sending their data to the cloud. Written in plain English by Dylan Asdale, registered nurse turned AI author and founder of <strong>Asdale Dynamics, LLC</strong> (Indiana, formed October 2026). Asdale Dynamics, LLC publishes beginner-friendly AI education, books, and practical tools.</p>
+
+  <h2>Quick start</h2>
+  <p>Install Ollama (Mac and Linux):</p>
+  <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+  <p>Start the service:</p>
+  <pre><code>ollama serve</code></pre>
+  <p>In a second terminal window, download and run a beginner-friendly model:</p>
+  <pre><code>ollama run llama3.2</code></pre>
+  <p>Type your draft at the prompt. Press <code>Ctrl+D</code> or type <code>/bye</code> to exit.</p>
+  <p>Windows users: download the installer from <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>, then open PowerShell or Command Prompt.</p>
+
+  <h2>Read the full manual</h2>
+  <p>The complete step-by-step guide is also available as plain-text documents in the <code>docs/</code> folder of this project:</p>
+  <ul>
+    <li><a href="setup.html">docs/01-setup-ollama.md</a> — Install Ollama and verify it works</li>
+    <li><a href="models.html">docs/02-choosing-models.md</a> — Pick a model that fits your computer</li>
+    <li><a href="drafting.html">docs/03-private-drafting.md</a> — Write and revise privately, offline</li>
+    <li><a href="safety.html">docs/04-data-safety.md</a> — Keep your data local, plus a printable privacy checklist</li>
+    <li><a href="faq.html">docs/05-faq-troubleshooting.md</a> — Frequently asked questions and troubleshooting</li>
+  </ul>
+
+  <div class="credit">
+    <p>Written by Dylan Asdale, founder of <strong>Asdale Dynamics, LLC</strong>. Plain English, step by step, never condescending—like a friend explaining it over coffee. Learn more at <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>.</p>
+    <p>This guide is educational only and is not medical advice.</p>
+    <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Asdale Dynamics, LLC. MIT License. Private Local AI with Ollama — a beginner manual for offline AI.</p>
+  </div>
+</footer>
+</body>
+</html>

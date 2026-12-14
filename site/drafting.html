@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Draft Privately — Private Local AI with Ollama</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div>
+      <h1 class="site-title"><a href="index.html">Private Local AI with Ollama</a></h1>
+      <p class="site-tagline">A beginner-friendly manual for running AI fully offline.</p>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="setup.html">1. Install Ollama</a>
+      <a href="models.html">2. Choose a Model</a>
+      <a href="drafting.html" class="active">3. Draft Privately</a>
+      <a href="safety.html">4. Data Safety</a>
+      <a href="faq.html">5. FAQ &amp; Troubleshooting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>3. Private Drafting, Offline</h1>
+  <p>This chapter shows how to use Ollama for real writing—emails, letters, journal entries, blog posts—without pasting your words into a public chatbot. Everything happens on your computer. No accounts, no cloud, no one reviewing your drafts.</p>
+
+  <h2>Why private drafting matters</h2>
+  <p>When you paste writing into a public AI chatbot, that text typically travels to a company's servers. It may be stored, read by human reviewers for quality or safety checks, and used to train future versions of the model. If your writing contains names, addresses, client details, health information, or anything you would not post on a bulletin board, a public chatbot is the wrong place for it.</p>
+  <p>Ollama keeps the model and your conversation on your machine. The model does not phone home. Your drafts never leave your computer unless you choose to send them somewhere yourself.</p>
+
+  <h2>The drafting workflow</h2>
+  <p>Here is a simple, repeatable process:</p>
+  <ol>
+    <li>Start Ollama (make sure its icon is visible in your tray or menu bar).</li>
+    <li>Open a terminal and run your model:</li>
+  </ol>
+  <pre><code>ollama run llama3.2</code></pre>
+  <ol start="3">
+    <li>Paste or type the writing you want help with.</li>
+    <li>Ask for exactly what you need. Be specific.</li>
+    <li>Copy the model's reply out of the terminal into your document.</li>
+    <li>Exit with <code>/bye</code> when you are done.</li>
+  </ol>
+
+  <h2>Example: polishing an email</h2>
+  <p>You have written a rough email to a landlord and want it to sound clearer. Start the model, then paste:</p>
+  <pre><code>Rewrite this email to be polite and concise. Keep my name and address out of it.
+
+Hi, I'm writing about the leak under the kitchen sink. It started Tuesday
+night and is dripping into the cabinet. Can someone come look at it this week?
+Thanks.</code></pre>
+  <p>The model might reply:</p>
+  <pre><code>Subject: Kitchen sink leak
+
+Hi,
+
+I'm writing to report a leak under the kitchen sink that started Tuesday
+night and is dripping into the cabinet. Could someone come take a look this
+week?
+
+Thank you,</code></pre>
+  <p>Copy that into your email app, add your name, and send. Your original draft and the rewrite stayed on your computer.</p>
+
+  <h2>Example: shortening a journal entry</h2>
+  <p>You wrote three pages in your journal and want a one-paragraph summary for your own records:</p>
+  <pre><code>Summarize this journal entry into one paragraph, keeping the tone personal:
+
+[ paste your entry here ]</code></pre>
+  <p>Because the model runs locally, you can paste personal reflections without worrying about them appearing in anyone's training data.</p>
+
+  <h2>Tips for better results</h2>
+  <ul>
+    <li>Be specific about the tone. "Friendly but professional," "short and kind," or "like explaining it to a friend" all give different results.</li>
+    <li>Ask for one change at a time. "Make it shorter" works better than "Fix everything about this."</li>
+    <li>If the reply is too formal or too casual, say so: "That is too formal. Rewrite it warmer."</li>
+    <li>You can paste several paragraphs at once. Local models handle a few thousand words easily.</li>
+  </ul>
+
+  <h2>Copying in and out safely</h2>
+  <p>Terminal windows can be tricky with copy and paste:</p>
+  <ul>
+    <li>On Windows PowerShell, right-click to paste, or use Ctrl+Shift+V in Windows Terminal.</li>
+    <li>On Mac Terminal, use Command + V to paste and Command + C to copy.</li>
+    <li>On Linux, use Ctrl+Shift+C and Ctrl+Shift+V in most terminals.</li>
+  </ul>
+  <p>If pasting a long document mangles the formatting, save your draft to a text file first, then paste smaller chunks. The model does not care about formatting; it only cares about the words.</p>
+
+  <h2>Saving drafts locally</h2>
+  <p>The terminal conversation disappears when you exit with <code>/bye</code>. If you want to keep a draft, copy the model's reply into a text file on your computer right away:</p>
+  <ul>
+    <li>Windows: Notepad, or <code>notepad draft.txt</code> from the terminal.</li>
+    <li>Mac: TextEdit (choose Make Plain Text from the Format menu), or TextEdit from the terminal with <code>open -e draft.txt</code>.</li>
+    <li>Linux: any text editor, or <code>nano draft.txt</code>.</li>
+  </ul>
+  <p>Name files clearly (<code>letter-to-landlord.txt</code>, <code>blog-draft-monday.txt</code>) and store them in a folder you back up like any other personal file.</p>
+
+  <h2>What comes next</h2>
+  <p>You now know how to draft privately. Continue to <a href="safety.html">Chapter 4</a> to learn how to confirm your data stays local, plus a printable privacy checklist you can hang by your computer.</p>
+
+  <div class="credit">
+    <p>Written by Dylan Asdale, founder of <strong>Asdale Dynamics, LLC</strong>. Plain English, step by step, never condescending—like a friend explaining it over coffee. Learn more at <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>.</p>
+    <p>This guide is educational only and is not medical advice.</p>
+    <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Asdale Dynamics, LLC. MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

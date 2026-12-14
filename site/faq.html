@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. FAQ &amp; Troubleshooting — Private Local AI with Ollama</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div>
+      <h1 class="site-title"><a href="index.html">Private Local AI with Ollama</a></h1>
+      <p class="site-tagline">A beginner-friendly manual for running AI fully offline.</p>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="setup.html">1. Install Ollama</a>
+      <a href="models.html">2. Choose a Model</a>
+      <a href="drafting.html">3. Draft Privately</a>
+      <a href="safety.html">4. Data Safety</a>
+      <a href="faq.html" class="active">5. FAQ &amp; Troubleshooting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>5. Frequently Asked Questions and Troubleshooting</h1>
+  <p>This chapter answers common questions and fixes common problems beginners hit when running Ollama locally. If something is not working, start here.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>Do I need to be good with computers?</h3>
+  <p>No. If you can download a program, open a terminal, and copy and paste, you can use Ollama. This guide avoids jargon where possible and explains each command before you run it.</p>
+
+  <h3>Does Ollama cost money?</h3>
+  <p>No. Ollama is free to download and use. The models available through it are free to run on your own hardware. There is no subscription, no paywall, and no credit card required.</p>
+
+  <h3>Will this make my computer slow?</h3>
+  <p>While a model is running, it uses memory and processor time. Your computer may feel a little slower, especially with larger models. Close your web browser and other heavy apps while drafting, and choose a smaller model (Chapter 2) if your computer has 8 gigabytes of RAM or less.</p>
+
+  <h3>Can I use this on an old laptop?</h3>
+  <p>Yes, but pick a small model like <code>llama3.2:1b</code> or <code>llama3.2:3b</code>. Old laptops run small models fine; answers just take a few seconds longer to appear.</p>
+
+  <h3>Do I need a graphics card?</h3>
+  <p>No. Ollama runs on your regular processor without a graphics card. A graphics card can make answers faster, but it is not required.</p>
+
+  <h3>Is my data really private?</h3>
+  <p>Yes, by default. Ollama runs locally and does not create accounts or upload chats. You verified this yourself in Chapter 4 by turning off Wi-Fi and confirming the model still answers. Your data only leaves your computer if you choose to send it somewhere.</p>
+
+  <h3>Can I use this at work?</h3>
+  <p>Generally yes, since nothing is sent to a public cloud. Check your workplace's IT policy first, especially in healthcare or finance, and never paste real patient or client identifiers into any AI tool as a habit. This guide is educational only and is not medical, legal, or compliance advice.</p>
+
+  <h3>What if I uninstall Ollama?</h3>
+  <p>Uninstalling removes the Ollama program. Model files may remain in Ollama's data folder unless you delete them manually. Before giving away a computer, delete Ollama's data folder and any text files containing your drafts.</p>
+
+  <h2>Troubleshooting</h2>
+
+  <h3><code>ollama: command not found</code></h3>
+  <p>Ollama is not in your terminal's PATH. On Windows, restart after installing and re-run the installer if needed. On Mac and Linux, open a new terminal window after installation, or re-run the install script:</p>
+  <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+
+  <h3><code>could not connect to the server</code></h3>
+  <p>Ollama is not running. On Windows and Mac, open the Ollama app. On Linux, run <code>ollama serve</code> in one terminal, then use a second terminal for commands.</p>
+
+  <h3>The download never finishes</h3>
+  <p>Model files are several gigabytes. Check your internet connection and available disk space, then run <code>ollama pull &lt;model&gt;</code> again. Ollama can resume interrupted downloads.</p>
+
+  <h3>Answers take a long time</h3>
+  <p>The first answer loads the model into memory and can take 10 to 30 seconds. Later answers are faster. Choose a smaller model if speed matters more than capability.</p>
+
+  <h3>The model says strange or wrong things</h3>
+  <p>Local models are helpful for drafting and rewriting, but they can make things up. Always read the result carefully before sending or publishing anything. This is especially important for work, health, or legal documents.</p>
+
+  <h2>Getting help</h2>
+  <p>The Ollama community and documentation at ollama.com cover advanced topics like GPU setup, custom models, and running Ollama as a background service. This guide covers the basics well enough to start drafting privately today.</p>
+
+  <div class="credit">
+    <p>Written by Dylan Asdale, founder of <strong>Asdale Dynamics, LLC</strong>. Plain English, step by step, never condescending—like a friend explaining it over coffee. Learn more at <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>.</p>
+    <p>This guide is educational only and is not medical advice.</p>
+    <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Asdale Dynamics, LLC. MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

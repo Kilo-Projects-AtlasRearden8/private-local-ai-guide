@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Choose a Model — Private Local AI with Ollama</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div>
+      <h1 class="site-title"><a href="index.html">Private Local AI with Ollama</a></h1>
+      <p class="site-tagline">A beginner-friendly manual for running AI fully offline.</p>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="setup.html">1. Install Ollama</a>
+      <a href="models.html" class="active">2. Choose a Model</a>
+      <a href="drafting.html">3. Draft Privately</a>
+      <a href="safety.html">4. Data Safety</a>
+      <a href="faq.html">5. FAQ &amp; Troubleshooting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>2. Choosing a Model That Fits Your Computer</h1>
+  <p>A model is the file that does the actual thinking. Ollama is the player; the model is the recording. You download a model once, and then it lives on your computer forever until you delete it. This chapter explains how to choose, download, list, and remove models, with plain-language guidance for beginners.</p>
+
+  <h2>What the names mean</h2>
+  <p>Models on Ollama have names like <code>llama3.2</code>, <code>phi3.5</code>, or <code>qwen2.5</code>. The first part is the family (who made it), and the number is the version. You may also see a size after a colon, like <code>llama3.2:3b</code> or <code>llama3.2:1b</code>. The <code>b</code> stands for billion parameters—roughly, the size of the model's "brain."</p>
+  <ul>
+    <li><code>1b</code> to <code>3b</code>: small, fast, runs on almost anything. Good for rewriting, summarizing, and light drafting.</li>
+    <li><code>7b</code> to <code>8b</code>: medium, smarter, needs about 8 to 16 gigabytes of RAM. Good for longer writing and editing.</li>
+    <li><code>70b</code> and up: large, very capable, needs serious hardware. Not recommended for beginners or everyday laptops.</li>
+  </ul>
+  <p>For private drafting on a normal laptop, start with <code>llama3.2:3b</code> or <code>phi3.5:3.8b</code>. Both are small, quick, and excellent for cleaning up writing.</p>
+
+  <h2>Download your first model</h2>
+  <p>Open a terminal (PowerShell or Command Prompt on Windows, Terminal on Mac or Linux) and run:</p>
+  <pre><code>ollama pull llama3.2</code></pre>
+  <p>This downloads the default <code>llama3.2</code> model. The download is a few gigabytes, so it may take several minutes depending on your internet speed. You only need to download it once. After that, the model works completely offline.</p>
+  <p>To get the explicitly small, fast version, run:</p>
+  <pre><code>ollama pull llama3.2:3b</code></pre>
+
+  <h2>Run the model</h2>
+  <p>Once the download finishes, start a chat:</p>
+  <pre><code>ollama run llama3.2</code></pre>
+  <p>You will see a prompt like <code>&gt;&gt;&gt;</code>. Type something and press Enter:</p>
+  <pre><code>&gt;&gt;&gt; Rewrite this email to sound friendly but professional: I need the report by Friday or the project is late.</code></pre>
+  <p>The model replies right there in the terminal. When you are done, press <code>Ctrl+D</code> or type <code>/bye</code> and press Enter to exit.</p>
+
+  <h2>See what you have downloaded</h2>
+  <pre><code>ollama list</code></pre>
+  <p>You will see a table with each model's name, size, and when you last modified it. This is useful when you have tried a few models and forget what is taking up space.</p>
+
+  <h2>Remove a model</h2>
+  <p>Models occupy several gigabytes each. If you download one you do not like, remove it:</p>
+  <pre><code>ollama rm llama3.2</code></pre>
+  <p>The space is freed immediately. You can always download it again later.</p>
+
+  <h2>Try a second model</h2>
+  <p>Having more than one model is handy. A small model for quick edits and a slightly larger one for bigger rewrites, for example:</p>
+  <pre><code>ollama pull phi3.5
+ollama run phi3.5</code></pre>
+  <p>Switch between models by exiting one (<code>/bye</code>) and running the other.</p>
+
+  <h2>How much memory does each model need?</h2>
+  <p>As a rule of thumb, multiply the <code>b</code> number by roughly two gigabytes of RAM:</p>
+  <table>
+    <tr><th>Model</th><th>Approximate RAM needed</th><th>Best for</th></tr>
+    <tr><td><code>llama3.2:1b</code></td><td>about 2–3 GB</td><td>Old laptops, quick fixes</td></tr>
+    <tr><td><code>llama3.2:3b</code></td><td>about 4–6 GB</td><td>Everyday drafting, email</td></tr>
+    <tr><td><code>phi3.5:3.8b</code></td><td>about 5–7 GB</td><td>Clear writing, summaries</td></tr>
+    <tr><td><code>llama3.2</code> (8b)</td><td>about 8–12 GB</td><td>Longer documents, editing</td></tr>
+  </table>
+  <p>If your computer has 8 gigabytes of RAM total, stick with 3b models and close other apps while you write. If it has 16 gigabytes or more, an 8b model will run comfortably.</p>
+
+  <h2>Do I need the biggest model?</h2>
+  <p>No. Bigger models sound more polished, but for fixing an email, tidying a journal entry, or shortening a paragraph, a 3b model is more than enough. The bigger models also download slower, use more battery, and take longer to answer. Start small. You can always upgrade later.</p>
+
+  <h2>Keep your models private</h2>
+  <p>Models you download with <code>ollama pull</code> are saved in a folder on your computer, not in an Ollama cloud account. There is no account to create, no login, and no subscription. If you move to a new computer, you download the models again there; nothing transfers automatically, and nothing is left behind on the old machine except the files you choose to move.</p>
+
+  <h2>What comes next</h2>
+  <p>You have a model installed. Continue to <a href="drafting.html">Chapter 3</a> to learn how to use it for private drafting without ever pasting your writing into a public chatbot.</p>
+
+  <div class="credit">
+    <p>Written by Dylan Asdale, founder of <strong>Asdale Dynamics, LLC</strong>. Plain English, step by step, never condescending—like a friend explaining it over coffee. Learn more at <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>.</p>
+    <p>This guide is educational only and is not medical advice.</p>
+    <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Asdale Dynamics, LLC. MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

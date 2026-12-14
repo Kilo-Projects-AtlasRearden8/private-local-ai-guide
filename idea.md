@@ -1,0 +1,6 @@
+Problem: People paste personal writing—journals, medical notes, client drafts—into public AI chatbots where it can be logged, reviewed by humans, or used to train future models. Example: a nurse writes a patient handoff note with identifying details and pastes it into a public chatbot to "make it sound professional," exposing private health information to a third-party cloud service.
+Who: Beginner AI users, writers, and healthcare workers who want AI help without sending their data to the cloud—Dylan Asdale's readers and Asdale Dynamics, LLC customers.
+Today: They either avoid local AI entirely because setup looks technical (terminal commands, model files, GPU confusion), or they keep pasting private text into public chatbots and hope for the best.
+Alternatives: Ollama's official docs (ollama.com) are accurate but command-line-first and assume comfort with terminals; LM Studio is a friendly GUI but its documentation is software-focused, not a writing/privacy workflow with a printable safety checklist.
+Why this wins: A plain-English, step-by-step beginner manual plus a static HTML site that teaches Ollama setup, offline model selection, private drafting, and data safety with no accounts and a printable privacy checklist—credited to Asdale Dynamics, LLC.
+VERDICT: BUILD

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. Install Ollama — Private Local AI with Ollama</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div>
+      <h1 class="site-title"><a href="index.html">Private Local AI with Ollama</a></h1>
+      <p class="site-tagline">A beginner-friendly manual for running AI fully offline.</p>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="setup.html" class="active">1. Install Ollama</a>
+      <a href="models.html">2. Choose a Model</a>
+      <a href="drafting.html">3. Draft Privately</a>
+      <a href="safety.html">4. Data Safety</a>
+      <a href="faq.html">5. FAQ &amp; Troubleshooting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>1. Install Ollama and Verify It Works</h1>
+  <p>Ollama is free software that runs AI language models on your own computer. Nothing you type gets sent to a cloud service, and you never need to create an account. This chapter walks you through installing Ollama on Windows, Mac, and Linux, starting it, and confirming everything is working.</p>
+
+  <h2>What Ollama does</h2>
+  <p>Think of Ollama as a player for AI models. Ollama itself does not "know" things; it runs a model file that you download once, after which the model lives entirely on your computer. You can turn off your Wi-Fi and keep chatting. The model cannot phone home because Ollama does not make outgoing requests to model providers by default. Your drafts, notes, and writing stay on your machine.</p>
+
+  <h2>Step 0: check what kind of computer you have</h2>
+  <p>You do not need a fancy gaming PC. A modest laptop from the last few years is enough for small models. Two things matter most:</p>
+  <ul>
+    <li><strong>Memory (RAM).</strong> A small model needs about 4 to 8 gigabytes of free RAM while it runs. If your computer has 8 gigabytes total, pick the smallest model in Chapter 2. If it has 16 or more, you have more choices.</li>
+    <li><strong>Disk space.</strong> Each model file is between roughly 2 and 5 gigabytes. Make sure you have at least 20 gigabytes free so you can try a couple of models.</li>
+  </ul>
+  <p>You do not need a graphics card. Ollama works with your regular processor, and it will just run a bit more slowly without one. That is fine for writing help.</p>
+
+  <h2>Windows</h2>
+  <ol>
+    <li>Go to ollama.com in your web browser and click Download for Windows.</li>
+    <li>Open the downloaded installer file and follow the prompts. Accept the default choices unless you have a reason to change them.</li>
+    <li>When installation finishes, Ollama starts automatically and puts an icon in your system tray (near the clock).</li>
+    <li>Open PowerShell: press the Windows key, type PowerShell, and press Enter.</li>
+    <li>Type <code>ollama --version</code> and press Enter. You should see a version number like <code>ollama version is 0.6.0</code> (the exact number may be newer).</li>
+  </ol>
+  <p>If PowerShell says <code>ollama: The term 'ollama' is not recognized</code>, restart your computer and try again. If it still does not work, reinstall Ollama and make sure you checked the box to add Ollama to your PATH during setup.</p>
+
+  <h2>Mac</h2>
+  <ol>
+    <li>Go to ollama.com and click Download for Mac.</li>
+    <li>Open the downloaded <code>.dmg</code> file and drag Ollama into your Applications folder.</li>
+    <li>Open Ollama from Launchpad or Spotlight. An icon appears in the menu bar.</li>
+    <li>Open Terminal: press Command + Space, type Terminal, and press Enter.</li>
+    <li>Type <code>ollama --version</code> and press Enter. You should see a version number.</li>
+  </ol>
+  <p>On Mac, Ollama can use your computer's chips (Apple silicon or Intel) without any extra setup.</p>
+
+  <h2>Linux</h2>
+  <ol>
+    <li>Open a terminal.</li>
+    <li>Run the official install script:</li>
+  </ol>
+  <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+  <p>This downloads and installs Ollama. You may be asked for your password.</p>
+  <ol start="3">
+    <li>Start the service:</li>
+  </ol>
+  <pre><code>ollama serve</code></pre>
+  <p>Leave this terminal running in the background. If you close it, Ollama stops.</p>
+  <ol start="4">
+    <li>Open a second terminal window and type:</li>
+  </ol>
+  <pre><code>ollama --version</code></pre>
+  <p>You should see a version number.</p>
+  <p>Some Linux distributions need <code>curl</code> installed first. If the command above fails, install curl with your package manager (for example, <code>sudo apt install curl</code> on Ubuntu) and run the install script again.</p>
+
+  <h2>Start Ollama every time</h2>
+  <p>On Windows and Mac, the Ollama app starts with your computer and runs in the background. On Linux, you can start <code>ollama serve</code> when you need it, or set it to start automatically with your system. For day-to-day use, just make sure the Ollama icon is visible in your tray or menu bar before you start a chat.</p>
+
+  <h2>Verify the installation</h2>
+  <p>Run this command:</p>
+  <pre><code>ollama list</code></pre>
+  <p>If you have not downloaded any models yet, you will see an empty list with column headers. That is normal—it means Ollama is installed and ready. If you instead see an error like <code>could not connect to the server</code>, Ollama is not running. Start it (<code>ollama serve</code> on Linux; open the app on Windows or Mac) and try again.</p>
+
+  <h2>Common hiccups</h2>
+  <ul>
+    <li><strong>Port already in use.</strong> Ollama normally listens on port 11434. If another program uses that port, Ollama will fail to start. Close the other program or restart your computer.</li>
+    <li><strong>Slow first response.</strong> The first time you ask a model a question, it loads into memory. That can take ten to thirty seconds. Later answers are faster.</li>
+    <li><strong>Not enough memory.</strong> If your computer gets very sluggish while a model runs, quit other applications and choose a smaller model from Chapter 2.</li>
+  </ul>
+
+  <h2>What comes next</h2>
+  <p>Once <code>ollama list</code> works, you are ready to download a model. Continue to <a href="models.html">Chapter 2</a> to pick one that fits your computer and your writing.</p>
+
+  <div class="credit">
+    <p>Written by Dylan Asdale, founder of <strong>Asdale Dynamics, LLC</strong>. Plain English, step by step, never condescending—like a friend explaining it over coffee. Learn more at <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>.</p>
+    <p>This guide is educational only and is not medical advice.</p>
+    <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Asdale Dynamics, LLC. MIT License.</p>
+  </div>
+</footer>
+</body>
+</html>

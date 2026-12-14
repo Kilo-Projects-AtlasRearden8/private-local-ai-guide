@@ -1,0 +1,14 @@
+{
+  "name": "private-local-ai-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for running AI fully offline with Ollama: setup, model selection, private drafting, and data safety.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
