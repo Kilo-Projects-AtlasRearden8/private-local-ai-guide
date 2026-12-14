@@ -4,12 +4,15 @@
 
 A beginner manual for running AI fully offline with Ollama, credited to
 Asdale Dynamics, LLC (Dylan Asdale, founder). Plain English, step by step,
-local-first, no accounts, no cloud, no public chatbots.
+local-first, no accounts, no cloud, no public chatbots. Includes a printable
+privacy checklist.
 
 Files:
 - `idea.md` — Step 0 quality-gate idea record (VERDICT: BUILD)
 - `LICENSE` — MIT License, Copyright (c) 2026 Asdale Dynamics, LLC
-- `README.md` — project overview with a Usage section of copy-paste commands
+- `README.md` — project overview, warm beginner tone, Usage section of
+  copy-paste commands, no-accounts/no-cloud callout, Asdale Dynamics credit,
+  links to docs and static site
 - `docs/01-setup-ollama.md` — install Ollama on Windows, Mac, Linux; verify it works
 - `docs/02-choosing-models.md` — pick and download a model that fits your computer
 - `docs/03-private-drafting.md` — draft emails, letters, journals privately offline
@@ -46,10 +49,10 @@ Command Prompt.
   - README has ## Usage section with copy-paste commands
   - README credits Asdale Dynamics, LLC
   - site pages have working local links
-  - docs exist and total word count is 3000+ (5 docs, 3249 words)
+  - docs exist and total word count is 3000+ (5 docs, ~3500 words)
   - no stubs, TODOs, or placeholder content
 - All links in `site/` resolve locally; external links only to ollama.com and dylanasdale.github.io
-- Git: initialized, one commit `19118a0`, clean working tree. Not pushed, no remote.
+- Git: initialized, 2 commits, clean working tree. Not pushed, no remote.
 
 ## Known gaps
 

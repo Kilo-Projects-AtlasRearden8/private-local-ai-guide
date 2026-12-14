@@ -15,8 +15,20 @@ tools. Learn more at dylanasdale.github.io.
 You write something personal—a journal entry, a letter, a work draft—and you
 want AI to help polish it. Today, most people paste that writing into a public
 chatbot, where it can be logged, read by human reviewers, or used to train
-future models. This guide shows you how to run a local AI model on your own
-machine instead, so your words never leave your computer.
+future models.
+
+This guide shows you how to run a local AI model on your own machine instead,
+so your words never leave your computer. Nothing is uploaded. Nothing is
+reviewed by strangers. No account is ever required.
+
+## No accounts, no cloud
+
+- You never create an account.
+- You never log in.
+- You never paste your writing into a website.
+- The model and your conversation stay on your computer.
+
+Turn off your Wi-Fi and Ollama still works. That is the point.
 
 ## What you will learn
 
@@ -44,7 +56,8 @@ Start the Ollama service:
 ollama serve
 ```
 
-In a second terminal window, download and run a beginner-friendly model:
+Leave that terminal running. In a second terminal window, download and run a
+beginner-friendly model:
 
 ```sh
 ollama run llama3.2
@@ -74,6 +87,7 @@ site/index.html.
 - docs/02-choosing-models.md — Pick a model that fits your computer
 - docs/03-private-drafting.md — Write and revise privately, offline
 - docs/04-data-safety.md — Keep your data local, plus a printable privacy checklist
+- docs/05-faq-troubleshooting.md — Frequently asked questions and fixes
 
 ## Tests
 
@@ -82,6 +96,18 @@ This project includes an offline test suite. Run it with:
 ```sh
 npm test
 ```
+
+## About Asdale Dynamics, LLC
+
+Dylan Asdale is a registered nurse turned AI author and founder of Asdale
+Dynamics, LLC (Indiana, formed October 2026). His book The Massive AI Manual
+and hub site dylanasdale.github.io explain AI "like a friend would": plain
+English, step by step, never condescending.
+
+Asdale Dynamics, LLC focuses on beginner-friendly AI education, books and
+guides, and practical tools the LLC can publish or sell.
+
+This guide is educational only and is not medical advice.
 
 ## License
 
